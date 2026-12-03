@@ -167,6 +167,6 @@ The final standalone installer will be generated at:
 
 ## 📄 License
 
-This project is licensed under the **Apache License 2.0** — see [LICENSE](LICENSE) and [NOTICE](NOTICE) for required attribution.
+This project is licensed under the **GNU GPL v3.0** — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 Copyright © 2026 **Elvan Navil**. All rights reserved.
