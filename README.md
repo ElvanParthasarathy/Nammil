@@ -167,6 +167,6 @@ The final standalone installer will be generated at:
 
 ## 📄 License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **Apache License 2.0** — see [LICENSE](LICENSE) and [NOTICE](NOTICE) for required attribution.
 
 Copyright © 2026 **Elvan Navil**. All rights reserved.
