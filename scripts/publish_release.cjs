@@ -127,7 +127,7 @@ async function main() {
       tag_name: tag,
       target_commitish: 'main',
       name: `Nammil ${tag}`,
-      body: `### ✨ What's New in ${tag}\n\n- **Multi-script Elvan Sans**: Restored full multi-script support across all four bundled Elvan Sans weights (Regular, Medium, SemiBold, Bold) so Malayalam, Hindi, Telugu, Kannada, Bengali, Gujarati, Punjabi, Odia, Sinhala, Thai, and other scripts render with Elvan Sans instead of falling back to system fonts.\n\n### 📥 Installation\nDownload \`Nammil-Setup.exe\` below and run the installer. Zero admin rights required.`,
+      body: `### ✨ What's New in ${tag}\n\n- **Visible update progress**: In-app updates now display the installer progress bar (\`/SILENT\`) instead of installing completely hidden (\`/VERYSILENT\`), so you can see progress before Nammil relaunches.\n\n### 📥 Installation\nDownload \`Nammil-Setup.exe\` below and run the installer. Zero admin rights required.`,
       draft: false,
       prerelease: false
     }, { 'Content-Type': 'application/json' });
