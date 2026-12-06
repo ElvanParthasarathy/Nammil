@@ -344,7 +344,7 @@ class UpdateManager {
   // "Restart & Install" quits the app, which fires before-quit: start the installer only once.
   _launchInstaller() {
     if (this._installerStarted) return;
-    spawn(this.downloadedInstallerPath, ['/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/SP-'], { detached: true, stdio: 'ignore' }).unref();
+    spawn(this.downloadedInstallerPath, ['/SILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/SP-'], { detached: true, stdio: 'ignore' }).unref();
     this._installerStarted = true;
   }
 
