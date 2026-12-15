@@ -439,7 +439,7 @@ export function BrandTab() {
 
           {/* Monochrome Pill Button for Brand Website */}
           <ButtonBase
-            onClick={() => openUrl('https://elvannavil.vercel.app')}
+            onClick={() => openUrl('https://elvanparthasarathy.vercel.app/products/nammil')}
             sx={{
               mt: 2,
               px: 2.75,
@@ -470,7 +470,7 @@ export function BrandTab() {
                 lineHeight: 1,
               }}
             >
-              elvannavil.vercel.app
+              elvanparthasarathy.vercel.app/products/nammil
             </Typography>
             <MaterialSymbol icon="arrow_forward" size={16} />
           </ButtonBase>

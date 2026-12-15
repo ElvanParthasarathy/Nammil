@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="MIT License" /></a>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&style=flat-square" alt="Windows 10/11" />
     <img src="https://img.shields.io/badge/Stack-Electron%20%7C%20React%2019%20%7C%20TypeScript-61DAFB?logo=react&style=flat-square" alt="Tech Stack" />
-    <a href="https://elvannavil.vercel.app"><img src="https://img.shields.io/badge/Elvan%20Navil-6C5CE7?style=flat-square" alt="Elvan Navil" /></a>
+    <a href="https://elvanparthasarathy.vercel.app/products/nammil"><img src="https://img.shields.io/badge/Nammil%20Website-6C5CE7?style=flat-square" alt="Nammil website" /></a>
     <a href="https://jaiprakashpartha.vercel.app/"><img src="https://img.shields.io/badge/Founder-Elvan%20Parthasarathy-00cec9?style=flat-square" alt="Founder & Developer" /></a>
   </p>
 </div>
@@ -146,7 +146,7 @@ The final standalone installer will be generated at:
 
 ## 🏢 Elvan Navil & Developer
 
-- **Elvan Navil**: [elvannavil.vercel.app](https://elvannavil.vercel.app) — *Thoughts, writings, and digital creations.*
+- **Elvan Parthasarathy**: [elvanparthasarathy.vercel.app](https://elvanparthasarathy.vercel.app) — *Thoughts, writings, and digital creations.*
 - **Founder & Developer**: [Elvan Parthasarathy](https://jaiprakashpartha.vercel.app/)
   - **GitHub**: [@ElvanParthasarathy](https://github.com/elvanparthasarathy)
   - **LinkedIn**: [in/jaiprakashpartha](https://www.linkedin.com/in/jaiprakashpartha)
